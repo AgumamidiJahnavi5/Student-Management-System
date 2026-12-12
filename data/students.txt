@@ -1,0 +1,10 @@
+[
+    {
+        "id": "101",
+        "name": "Jahnavi",
+        "age": 20,
+        "course": "AIML",
+        "marks": 92.0,
+        "category": "Merit Student"
+    }
+]
